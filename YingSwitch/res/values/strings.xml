@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">银彩随光</string>
+    <string name="module_description">API 102 · 为 HyperOS 4 的浅色和深色模式分别搭配桌面壁纸、MTZ 图标。作用域仅勾选系统界面，图标切换需要 Root。点模块设置打开。</string>
+    <style name="YinTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F1F2F5</item>
+        <item name="android:colorAccent">#C92238</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
